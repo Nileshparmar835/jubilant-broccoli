@@ -1,0 +1,115 @@
+{
+  "language": "en",
+  "hooks": [
+    {
+      "line": "My train ticket showed tomorrow’s date. Then I saw my name on the missing poster.",
+      "angle": "discovery",
+      "frame": "Ticket held beside the poster",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 4,
+      "question": 4,
+      "stakes": 4,
+      "payoff": 4,
+      "voice": 3
+    },
+    {
+      "line": "Why was my face on a missing poster dated tomorrow?",
+      "angle": "question",
+      "frame": "Pull back from the date to a matching face",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 4,
+      "question": 4,
+      "stakes": 4,
+      "payoff": 4,
+      "voice": 4
+    },
+    {
+      "line": "I had ten minutes to stop my own disappearance.",
+      "angle": "clock",
+      "frame": "Countdown on the departure board",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 3,
+      "question": 3,
+      "stakes": 4,
+      "payoff": 3,
+      "voice": 4
+    },
+    {
+      "line": "My sister tore down my missing poster before I could read it.",
+      "angle": "interruption",
+      "frame": "A hand rips through the picture",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 4,
+      "question": 4,
+      "stakes": 3,
+      "payoff": 4,
+      "voice": 4
+    },
+    {
+      "line": "Never board a train if your face is on the platform wall.",
+      "angle": "warning",
+      "frame": "Doors close beside the poster",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 4,
+      "question": 3,
+      "stakes": 3,
+      "payoff": 3,
+      "voice": 4
+    },
+    {
+      "line": "I found a missing poster at the station.",
+      "angle": "discovery",
+      "frame": "Paper under a bench",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 3,
+      "question": 2,
+      "stakes": 1,
+      "payoff": 3,
+      "voice": 4
+    },
+    {
+      "line": "The boy in the photo had my scar.",
+      "angle": "detail",
+      "frame": "Match the two scars",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 4,
+      "question": 4,
+      "stakes": 3,
+      "payoff": 4,
+      "voice": 4
+    },
+    {
+      "line": "Someone knew I would vanish before I did.",
+      "angle": "prediction",
+      "frame": "A printer spits out a poster",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 3,
+      "question": 3,
+      "stakes": 4,
+      "payoff": 3,
+      "voice": 4
+    },
+    {
+      "line": "The last train was empty except for a thousand pictures of me.",
+      "angle": "scale",
+      "frame": "Photos on every seat",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 4,
+      "question": 4,
+      "stakes": 3,
+      "payoff": 2,
+      "voice": 4
+    },
+    {
+      "line": "I called the number on my missing poster. My sister answered.",
+      "angle": "call",
+      "frame": "Sister picks up across the tracks",
+      "answer": "My sister sent the poster back through the station printer to keep me off the train that disappears at midnight.",
+      "image": 4,
+      "question": 4,
+      "stakes": 4,
+      "payoff": 4,
+      "voice": 4
+    }
+  ]
+}
