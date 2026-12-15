@@ -1,0 +1,176 @@
+[
+{
+"kind": "whoosh",
+"t": 0.2
+},
+{
+"t": 1.207,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "sparkle",
+"t": 2.4
+},
+{
+"t": 2.607,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 3.975,
+"kind": "num"
+},
+{
+"t": 5.851,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 7.487,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "click",
+"t": 11.566
+},
+{
+"t": 15.837,
+"kind": "whoosh"
+},
+{
+"t": 16.523,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 18.898,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "clap",
+"t": 19.871
+},
+{
+"kind": "ring",
+"t": 23.973
+},
+{
+"t": 24.96,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 25.842,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "buzz",
+"t": 27.749
+},
+{
+"t": 28.401,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 29.391,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 30.43,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "whoosh",
+"t": 32.226
+},
+{
+"kind": "whoosh",
+"t": 33.726
+},
+{
+"t": 33.785,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 34.968,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "rain",
+"t": 43.981
+},
+{
+"kind": "rumble",
+"t": 44.181
+},
+{
+"t": 44.769,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "boom",
+"t": 45.781,
+"a": 0.14
+},
+{
+"t": 47.059,
+"kind": "whoosh"
+},
+{
+"kind": "thud",
+"t": 47.459
+},
+{
+"t": 47.975,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "click",
+"t": 48.359
+},
+{
+"t": 48.689,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "click",
+"t": 49.159
+},
+{
+"kind": "click",
+"t": 55.925
+},
+{
+"kind": "whoosh",
+"t": 57.395
+},
+{
+"kind": "boom",
+"t": 60.595,
+"a": 0.18
+},
+{
+"t": 61.923,
+"kind": "hit"
+},
+{
+"t": 61.953,
+"kind": "flash"
+},
+{
+"kind": "chime",
+"t": 62.195
+}
+]

@@ -1,0 +1,14 @@
+01 hook         hook     speed 1.10 pause 0.16 voice F3 steps 12  4.42s
+02 msg          reveal   speed 0.97 pause 0.40 voice F3 steps 12  4.32s
+03 sender       reveal   speed 0.97 pause 0.60 voice F3 steps 12  2.77s
+04 joke         story    speed 1.05 pause 0.24 voice F3 steps 12  2.66s
+05 asleep       setup    speed 1.00 pause 0.36 voice F3 steps 12  3.85s
+06 msg2         build    speed 1.04 pause 0.24 voice F3 steps 12  2.60s
+07 clue         reveal   speed 0.97 pause 0.50 voice F3 steps 12  4.66s
+08 knock        rush     speed 1.15 pause 0.18 voice F3 steps 12  1.91s
+09 papa         whisper  speed 0.95 pause 0.45 voice F3 steps 12  2.95s
+10 papasay      confess  speed 0.92 pause 0.35 voice M2 steps 12  1.39s
+11 run          hit      speed 0.95 pause 0.55 voice F3 steps 12  1.71s
+12 last         story    speed 1.05 pause 0.24 voice F3 steps 12  2.16s
+13 end          final    speed 0.95 pause 2.20 voice F3 steps 12  3.74s
+total 45.60s, speed std 0.065

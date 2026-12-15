@@ -1,0 +1,16 @@
+01 hook         hook     speed 1.10 pause 0.16 voice M1 steps 12  3.56s
+02 army         story    speed 1.05 pause 0.24 voice M1 steps 12  6.00s
+03 capsule      setup    speed 1.00 pause 0.36 voice M1 steps 12  5.51s
+04 laugh        rush     speed 1.15 pause 0.18 voice M1 steps 12  1.65s
+05 quote        confess  speed 1.00 pause 0.50 voice M5 steps 12  2.73s
+06 calm         hold     speed 0.98 pause 0.55 voice M1 steps 12  2.23s
+07 tel          story    speed 1.05 pause 0.24 voice M1 steps 12  3.44s
+08 radio        rush     speed 1.15 pause 0.18 voice M1 steps 12  4.20s
+09 daily        build    speed 1.04 pause 0.24 voice M1 steps 12  4.23s
+10 yousee       story    speed 1.05 pause 0.24 voice M1 steps 12  7.54s
+11 storm        reveal   speed 0.97 pause 0.40 voice M1 steps 12  2.68s
+12 down         hit      speed 0.95 pause 0.55 voice M1 steps 12  2.72s
+13 write        whisper  speed 0.95 pause 0.45 voice M1 steps 12  3.65s
+14 tie          story    speed 1.05 pause 0.24 voice M1 steps 12  2.33s
+15 end          final    speed 0.95 pause 1.80 voice M1 steps 12  6.06s
+total 64.85s, speed std 0.065
