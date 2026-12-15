@@ -1,0 +1,18 @@
+01 run          rush     speed 1.15 pause 0.18 voice F3 steps 12  3.17s
+02 stop         hit      speed 0.95 pause 0.55 voice F3 steps 12  3.09s
+03 voice        reveal   speed 0.97 pause 0.40 voice F3 steps 12  2.27s
+04 bhaiya       confess  speed 0.93 pause 0.60 voice M4 steps 12  0.93s
+05 freeze       twist    speed 0.97 pause 0.45 voice F3 steps 12  3.36s
+06 past         story    speed 1.05 pause 0.24 voice F3 steps 12  4.91s
+07 past2        story    speed 1.05 pause 0.24 voice F3 steps 12  1.87s
+08 msg3         build    speed 1.04 pause 0.24 voice F3 steps 12  2.91s
+09 full         reveal   speed 0.97 pause 0.50 voice F3 steps 12  5.00s
+10 aadhi        story    speed 1.05 pause 0.24 voice F3 steps 12  3.21s
+11 together     build    speed 1.04 pause 0.24 voice F3 steps 12  3.91s
+12 chacha       story    speed 1.05 pause 0.24 voice F3 steps 12  3.44s
+13 hug          confess  speed 0.95 pause 0.50 voice F3 steps 12  2.76s
+14 clock        reveal   speed 0.97 pause 0.40 voice F3 steps 12  4.85s
+15 type         setup    speed 1.00 pause 0.36 voice F3 steps 12  3.94s
+16 loop         whisper  speed 0.95 pause 0.45 voice F3 steps 12  2.98s
+17 end          final    speed 0.95 pause 2.20 voice F3 steps 12  3.92s
+total 64.54s, speed std 0.056

@@ -1,0 +1,256 @@
+[
+{
+"kind": "braam",
+"t": 0.0,
+"a": 0.18
+},
+{
+"kind": "buzz",
+"t": 0.3
+},
+{
+"t": 1.331,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "buzz",
+"t": 1.4
+},
+{
+"t": 2.59,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 3.301,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "ding",
+"t": 4.577
+},
+{
+"kind": "sting",
+"t": 4.727
+},
+{
+"t": 5.944,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 6.679,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 7.882,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "riser",
+"t": 10.495,
+"dur": 1.1
+},
+{
+"kind": "braam",
+"t": 10.545
+},
+{
+"t": 10.725,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 10.875,
+"kind": "hit"
+},
+{
+"t": 10.905,
+"kind": "flash"
+},
+{
+"t": 13.315,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 14.509,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 16.729,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 17.564,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "creak",
+"t": 17.765
+},
+{
+"t": 18.816,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "ding",
+"t": 19.775
+},
+{
+"kind": "heartbeat",
+"t": 20.775
+},
+{
+"t": 20.818,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 21.557,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "tick",
+"t": 23.012
+},
+{
+"kind": "tick",
+"t": 23.612
+},
+{
+"kind": "tick",
+"t": 24.212
+},
+{
+"kind": "tick",
+"t": 24.812
+},
+{
+"kind": "tick",
+"t": 25.412
+},
+{
+"t": 27.772,
+"kind": "whoosh"
+},
+{
+"kind": "knock",
+"t": 28.272
+},
+{
+"kind": "boom",
+"t": 28.272,
+"a": 0.12
+},
+{
+"t": 28.282,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "knock",
+"t": 28.672
+},
+{
+"kind": "knock",
+"t": 29.072
+},
+{
+"t": 29.862,
+"kind": "walk",
+"dur": 2.2
+},
+{
+"kind": "step",
+"t": 30.462
+},
+{
+"kind": "step",
+"t": 30.962
+},
+{
+"kind": "step",
+"t": 31.462
+},
+{
+"kind": "step",
+"t": 31.962
+},
+{
+"kind": "creak",
+"t": 34.165,
+"a": 0.08
+},
+{
+"t": 35.004,
+"kind": "whoosh"
+},
+{
+"kind": "gasp",
+"t": 35.004,
+"a": 0.07
+},
+{
+"kind": "whoosh",
+"t": 35.054
+},
+{
+"kind": "thud",
+"t": 35.604
+},
+{
+"t": 35.738,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "heartbeat",
+"t": 37.465
+},
+{
+"t": 37.998,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "heartbeat",
+"t": 38.265
+},
+{
+"kind": "riser",
+"t": 39.165,
+"dur": 1.6
+},
+{
+"t": 39.661,
+"kind": "flash"
+},
+{
+"kind": "braam",
+"t": 39.661,
+"a": 0.26
+},
+{
+"t": 42.601,
+"kind": "hit"
+},
+{
+"t": 42.631,
+"kind": "flash"
+},
+{
+"kind": "sting",
+"t": 42.861,
+"a": 0.12
+}
+]

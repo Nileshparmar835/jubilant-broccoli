@@ -1,0 +1,1727 @@
+{
+ "title": "ये लोग bridge बनाते नहीं, उगाते हैं",
+ "file": "Bridge-Jo-Ugaya-Jata-Hai",
+ "narrator": {
+  "engine": "supertonic",
+  "lang": "hi",
+  "voice": "M1",
+  "steps": 12,
+  "name": "कथावाचक"
+ },
+ "music": {
+  "key": 57,
+  "start": "comic",
+  "gain": 1.2,
+  "fxGain": 1.2,
+  "duck": 0.45
+ },
+ "accent": [
+  "bridge",
+  "steel",
+  "पंद्रह",
+  "जंग",
+  "ज़िंदा",
+  "strong"
+ ],
+ "pronounce": {},
+ "cast": {
+  "dadi": {
+   "name": "दादी",
+   "role": "जड़ों से bridge उगाने वाली",
+   "coat": "#b0413e",
+   "accent": "#f0c060",
+   "hair": "#e8e4dc",
+   "hairStyle": "bun",
+   "pattern": "scarf",
+   "elder": true,
+   "size": 0.95
+  },
+  "contractor": {
+   "name": "Contractor",
+   "role": "शहर से आया, मज़ाक उड़ाने वाला",
+   "coat": "#3e6fb0",
+   "accent": "#f2c230",
+   "hair": "#1d1a18",
+   "hairStyle": "neat",
+   "pattern": "suit",
+   "glasses": true,
+   "size": 1.08
+  }
+ },
+ "places": {
+  "young": {
+   "kind": "vista",
+   "time": "dusk",
+   "ground": "#5f7f4c",
+   "world": {
+    "seed": 11,
+    "sky": [
+     "#6f98a4",
+     "#aecbc8",
+     "#dcebe3"
+    ],
+    "fogColor": "#aecbc8",
+    "fogNear": 10,
+    "fogFar": 28,
+    "backdrop": "hills",
+    "layers": 3,
+    "colors": [
+     "#8fb5ad",
+     "#6c9a89",
+     "#4a7a68"
+    ],
+    "keep": {
+     "x": [
+      -2.7,
+      2.7
+     ],
+     "z": [
+      -8.2,
+      3.6
+     ]
+    },
+    "maxProps": 20,
+    "spacing": 1.7,
+    "clouds": 6,
+    "patches": {
+     "n": 9,
+     "color": "#6f8f55"
+    },
+    "dots": {
+     "n": 50,
+     "r": 0.045,
+     "colors": [
+      "#ffd23f",
+      "#ffffff",
+      "#ff8fb0"
+     ]
+    },
+    "scatter": [
+     {
+      "p": "palm",
+      "n": 5,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -2.2
+      ],
+      "s": [
+       0.9,
+       1.3
+      ],
+      "colors": [
+       "#3f9a55",
+       "#2f8a50"
+      ]
+     },
+     {
+      "p": "bamboo",
+      "n": 3,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -3
+      ]
+     },
+     {
+      "p": "rock",
+      "n": 4,
+      "x": [
+       -7,
+       7
+      ],
+      "z": [
+       -6,
+       -1.5
+      ],
+      "s": [
+       0.8,
+       1.4
+      ]
+     },
+     {
+      "p": "hut",
+      "n": 3,
+      "x": [
+       -9,
+       9
+      ],
+      "z": [
+       -11,
+       -8
+      ],
+      "s": [
+       0.8,
+       1.1
+      ],
+      "colors": [
+       "#c9b28a",
+       "#d9c29a",
+       "#b8a07a"
+      ],
+      "anywhere": true
+     },
+     {
+      "p": "flowers",
+      "n": 4,
+      "x": [
+       -4.5,
+       4.5
+      ],
+      "z": [
+       -1.2,
+       2.8
+      ],
+      "gap": 1.0,
+      "anywhere": true
+     }
+    ]
+   },
+   "props": [
+    {
+     "p": "river",
+     "x": 0,
+     "z": -3.6,
+     "len": 7.5
+    },
+    {
+     "p": "rootbridge",
+     "x": 0,
+     "z": -1.6,
+     "grow": 0.2,
+     "scaffold": true,
+     "id": "rb",
+     "frame": 1.15,
+     "frameAt": [
+      0.25,
+      0.6,
+      -1.6
+     ]
+    },
+    {
+     "p": "waterfall",
+     "x": -4.6,
+     "z": -7.2,
+     "s": 0.9
+    }
+   ]
+  },
+  "steel": {
+   "kind": "vista",
+   "time": "day",
+   "ground": "#6fa352",
+   "world": {
+    "seed": 11,
+    "sky": [
+     "#4aa8e8",
+     "#9fd6f4",
+     "#e6f6ff"
+    ],
+    "fogColor": "#cfeaf8",
+    "fogNear": 10,
+    "fogFar": 28,
+    "backdrop": "hills",
+    "layers": 3,
+    "colors": [
+     "#9fcad8",
+     "#6faf9a",
+     "#4a9a6a"
+    ],
+    "keep": {
+     "x": [
+      -2.7,
+      2.7
+     ],
+     "z": [
+      -8.2,
+      3.6
+     ]
+    },
+    "maxProps": 20,
+    "spacing": 1.7,
+    "clouds": 6,
+    "patches": {
+     "n": 9,
+     "color": "#80b35f"
+    },
+    "dots": {
+     "n": 50,
+     "r": 0.045,
+     "colors": [
+      "#ffd23f",
+      "#ffffff",
+      "#ff8fb0"
+     ]
+    },
+    "scatter": [
+     {
+      "p": "palm",
+      "n": 5,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -2.2
+      ],
+      "s": [
+       0.9,
+       1.3
+      ],
+      "colors": [
+       "#3f9a55",
+       "#2f8a50"
+      ]
+     },
+     {
+      "p": "bamboo",
+      "n": 3,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -3
+      ]
+     },
+     {
+      "p": "rock",
+      "n": 4,
+      "x": [
+       -7,
+       7
+      ],
+      "z": [
+       -6,
+       -1.5
+      ],
+      "s": [
+       0.8,
+       1.4
+      ]
+     },
+     {
+      "p": "hut",
+      "n": 3,
+      "x": [
+       -9,
+       9
+      ],
+      "z": [
+       -11,
+       -8
+      ],
+      "s": [
+       0.8,
+       1.1
+      ],
+      "colors": [
+       "#c9b28a",
+       "#d9c29a",
+       "#b8a07a"
+      ],
+      "anywhere": true
+     },
+     {
+      "p": "flowers",
+      "n": 4,
+      "x": [
+       -4.5,
+       4.5
+      ],
+      "z": [
+       -1.2,
+       2.8
+      ],
+      "gap": 1.0,
+      "anywhere": true
+     }
+    ],
+    "sun": {
+     "x": 0.3,
+     "y": 0.78,
+     "color": "#fff3b0",
+     "r": 0.04
+    }
+   },
+   "props": [
+    {
+     "p": "river",
+     "x": 0,
+     "z": -3.6,
+     "len": 7.5
+    },
+    {
+     "p": "steelbridge",
+     "x": 0,
+     "z": -1.6,
+     "id": "sb",
+     "sign": "NEW BRIDGE",
+     "frame": 1.15,
+     "frameAt": [
+      0.25,
+      0.75,
+      -1.6
+     ]
+    },
+    {
+     "p": "waterfall",
+     "x": -4.6,
+     "z": -7.2,
+     "s": 0.9
+    }
+   ]
+  },
+  "years": {
+   "kind": "vista",
+   "time": "warm",
+   "ground": "#7f8a4c",
+   "world": {
+    "seed": 11,
+    "sky": [
+     "#ff9a5a",
+     "#ffcf8a",
+     "#fff0c8"
+    ],
+    "fogColor": "#ffe2b0",
+    "fogNear": 10,
+    "fogFar": 28,
+    "backdrop": "hills",
+    "layers": 3,
+    "colors": [
+     "#e8b890",
+     "#b8946a",
+     "#7a8a5a"
+    ],
+    "keep": {
+     "x": [
+      -2.7,
+      2.7
+     ],
+     "z": [
+      -8.2,
+      3.6
+     ]
+    },
+    "maxProps": 20,
+    "spacing": 1.7,
+    "clouds": 6,
+    "patches": {
+     "n": 9,
+     "color": "#6f8f55"
+    },
+    "dots": {
+     "n": 50,
+     "r": 0.045,
+     "colors": [
+      "#ffd23f",
+      "#ffffff",
+      "#ff8fb0"
+     ]
+    },
+    "scatter": [
+     {
+      "p": "palm",
+      "n": 5,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -2.2
+      ],
+      "s": [
+       0.9,
+       1.3
+      ],
+      "colors": [
+       "#3f9a55",
+       "#2f8a50"
+      ]
+     },
+     {
+      "p": "bamboo",
+      "n": 3,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -3
+      ]
+     },
+     {
+      "p": "rock",
+      "n": 4,
+      "x": [
+       -7,
+       7
+      ],
+      "z": [
+       -6,
+       -1.5
+      ],
+      "s": [
+       0.8,
+       1.4
+      ]
+     },
+     {
+      "p": "hut",
+      "n": 3,
+      "x": [
+       -9,
+       9
+      ],
+      "z": [
+       -11,
+       -8
+      ],
+      "s": [
+       0.8,
+       1.1
+      ],
+      "colors": [
+       "#c9b28a",
+       "#d9c29a",
+       "#b8a07a"
+      ],
+      "anywhere": true
+     },
+     {
+      "p": "flowers",
+      "n": 4,
+      "x": [
+       -4.5,
+       4.5
+      ],
+      "z": [
+       -1.2,
+       2.8
+      ],
+      "gap": 1.0,
+      "anywhere": true
+     }
+    ],
+    "sun": {
+     "x": 0.55,
+     "y": 0.72,
+     "color": "#ffcf6a",
+     "r": 0.05
+    }
+   },
+   "props": [
+    {
+     "p": "river",
+     "x": 0,
+     "z": -3.6,
+     "len": 7.5
+    },
+    {
+     "p": "rootbridge",
+     "x": 0,
+     "z": -1.6,
+     "grow": 0.6,
+     "scaffold": true,
+     "id": "rb",
+     "frame": 1.15,
+     "frameAt": [
+      0.25,
+      0.75,
+      -1.6
+     ]
+    },
+    {
+     "p": "waterfall",
+     "x": -4.6,
+     "z": -7.2,
+     "s": 0.9
+    }
+   ]
+  },
+  "flood": {
+   "kind": "vista",
+   "time": "storm",
+   "ground": "#3f5a44",
+   "world": {
+    "seed": 11,
+    "sky": [
+     "#1c2440",
+     "#3a4468",
+     "#5a6488"
+    ],
+    "fogColor": "#3a4468",
+    "fogNear": 10,
+    "fogFar": 28,
+    "backdrop": "hills",
+    "layers": 3,
+    "colors": [
+     "#34406a",
+     "#2a3558",
+     "#1e2846"
+    ],
+    "keep": {
+     "x": [
+      -2.7,
+      2.7
+     ],
+     "z": [
+      -8.2,
+      3.6
+     ]
+    },
+    "maxProps": 20,
+    "spacing": 1.7,
+    "clouds": 9,
+    "patches": {
+     "n": 9,
+     "color": "#6f8f55"
+    },
+    "dots": {
+     "n": 50,
+     "r": 0.045,
+     "colors": [
+      "#9fb0d0"
+     ]
+    },
+    "scatter": [
+     {
+      "p": "palm",
+      "n": 5,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -2.2
+      ],
+      "s": [
+       0.9,
+       1.3
+      ],
+      "colors": [
+       "#3f9a55",
+       "#2f8a50"
+      ]
+     },
+     {
+      "p": "bamboo",
+      "n": 3,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -3
+      ]
+     },
+     {
+      "p": "rock",
+      "n": 4,
+      "x": [
+       -7,
+       7
+      ],
+      "z": [
+       -6,
+       -1.5
+      ],
+      "s": [
+       0.8,
+       1.4
+      ]
+     },
+     {
+      "p": "hut",
+      "n": 3,
+      "x": [
+       -9,
+       9
+      ],
+      "z": [
+       -11,
+       -8
+      ],
+      "s": [
+       0.8,
+       1.1
+      ],
+      "colors": [
+       "#c9b28a",
+       "#d9c29a",
+       "#b8a07a"
+      ],
+      "anywhere": true
+     },
+     {
+      "p": "flowers",
+      "n": 4,
+      "x": [
+       -4.5,
+       4.5
+      ],
+      "z": [
+       -1.2,
+       2.8
+      ],
+      "gap": 1.0,
+      "anywhere": true
+     }
+    ],
+    "cloudColor": "rgba(30,36,64,.8)"
+   },
+   "props": [
+    {
+     "p": "river",
+     "x": 0,
+     "z": -3.6,
+     "len": 7.5,
+     "flood": true
+    },
+    {
+     "p": "steelbridge",
+     "x": 0,
+     "z": -1.6,
+     "id": "sb",
+     "rust": 1,
+     "broken": true,
+     "frame": 1.15,
+     "frameAt": [
+      0.25,
+      0.75,
+      -1.6
+     ]
+    },
+    {
+     "p": "waterfall",
+     "x": -4.6,
+     "z": -7.2,
+     "s": 0.9
+    }
+   ],
+   "rain": true
+  },
+  "rootstorm": {
+   "kind": "vista",
+   "time": "storm",
+   "ground": "#3f5a44",
+   "world": {
+    "seed": 11,
+    "sky": [
+     "#1c2440",
+     "#3a4468",
+     "#5a6488"
+    ],
+    "fogColor": "#3a4468",
+    "fogNear": 10,
+    "fogFar": 28,
+    "backdrop": "hills",
+    "layers": 3,
+    "colors": [
+     "#34406a",
+     "#2a3558",
+     "#1e2846"
+    ],
+    "keep": {
+     "x": [
+      -2.7,
+      2.7
+     ],
+     "z": [
+      -8.2,
+      3.6
+     ]
+    },
+    "maxProps": 20,
+    "spacing": 1.7,
+    "clouds": 9,
+    "patches": {
+     "n": 9,
+     "color": "#6f8f55"
+    },
+    "dots": {
+     "n": 50,
+     "r": 0.045,
+     "colors": [
+      "#ffd23f",
+      "#ffffff",
+      "#ff8fb0"
+     ]
+    },
+    "scatter": [
+     {
+      "p": "palm",
+      "n": 5,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -2.2
+      ],
+      "s": [
+       0.9,
+       1.3
+      ],
+      "colors": [
+       "#3f9a55",
+       "#2f8a50"
+      ]
+     },
+     {
+      "p": "bamboo",
+      "n": 3,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -3
+      ]
+     },
+     {
+      "p": "rock",
+      "n": 4,
+      "x": [
+       -7,
+       7
+      ],
+      "z": [
+       -6,
+       -1.5
+      ],
+      "s": [
+       0.8,
+       1.4
+      ]
+     },
+     {
+      "p": "hut",
+      "n": 3,
+      "x": [
+       -9,
+       9
+      ],
+      "z": [
+       -11,
+       -8
+      ],
+      "s": [
+       0.8,
+       1.1
+      ],
+      "colors": [
+       "#c9b28a",
+       "#d9c29a",
+       "#b8a07a"
+      ],
+      "anywhere": true
+     },
+     {
+      "p": "flowers",
+      "n": 4,
+      "x": [
+       -4.5,
+       4.5
+      ],
+      "z": [
+       -1.2,
+       2.8
+      ],
+      "gap": 1.0,
+      "anywhere": true
+     }
+    ],
+    "cloudColor": "rgba(30,36,64,.8)"
+   },
+   "props": [
+    {
+     "p": "river",
+     "x": 0,
+     "z": -3.6,
+     "len": 7.5,
+     "flood": true
+    },
+    {
+     "p": "rootbridge",
+     "x": 0,
+     "z": -1.6,
+     "grow": 1,
+     "id": "rb",
+     "frame": 1.15,
+     "frameAt": [
+      0.25,
+      0.75,
+      -1.6
+     ]
+    },
+    {
+     "p": "steelbridge",
+     "x": 0.3,
+     "z": -5.2,
+     "rust": 1,
+     "broken": true,
+     "s": 0.8
+    },
+    {
+     "p": "waterfall",
+     "x": -4.6,
+     "z": -7.2,
+     "s": 0.9
+    }
+   ],
+   "rain": true
+  },
+  "end": {
+   "kind": "vista",
+   "time": "dusk",
+   "ground": "#7a8a4c",
+   "world": {
+    "seed": 11,
+    "sky": [
+     "#ff9a5a",
+     "#ffcf8a",
+     "#fff0c8"
+    ],
+    "fogColor": "#ffd9a8",
+    "fogNear": 10,
+    "fogFar": 28,
+    "backdrop": "hills",
+    "layers": 3,
+    "colors": [
+     "#e8a880",
+     "#a8805a",
+     "#5f7a4a"
+    ],
+    "keep": {
+     "x": [
+      -2.7,
+      2.7
+     ],
+     "z": [
+      -8.2,
+      3.6
+     ]
+    },
+    "maxProps": 20,
+    "spacing": 1.7,
+    "clouds": 6,
+    "patches": {
+     "n": 9,
+     "color": "#6f8f55"
+    },
+    "dots": {
+     "n": 50,
+     "r": 0.045,
+     "colors": [
+      "#ffd23f",
+      "#ffffff",
+      "#ff8fb0"
+     ]
+    },
+    "scatter": [
+     {
+      "p": "palm",
+      "n": 5,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -2.2
+      ],
+      "s": [
+       0.9,
+       1.3
+      ],
+      "colors": [
+       "#3f9a55",
+       "#2f8a50"
+      ]
+     },
+     {
+      "p": "bamboo",
+      "n": 3,
+      "x": [
+       -8,
+       8
+      ],
+      "z": [
+       -9,
+       -3
+      ]
+     },
+     {
+      "p": "rock",
+      "n": 4,
+      "x": [
+       -7,
+       7
+      ],
+      "z": [
+       -6,
+       -1.5
+      ],
+      "s": [
+       0.8,
+       1.4
+      ]
+     },
+     {
+      "p": "hut",
+      "n": 3,
+      "x": [
+       -9,
+       9
+      ],
+      "z": [
+       -11,
+       -8
+      ],
+      "s": [
+       0.8,
+       1.1
+      ],
+      "colors": [
+       "#c9b28a",
+       "#d9c29a",
+       "#b8a07a"
+      ],
+      "anywhere": true
+     },
+     {
+      "p": "flowers",
+      "n": 4,
+      "x": [
+       -4.5,
+       4.5
+      ],
+      "z": [
+       -1.2,
+       2.8
+      ],
+      "gap": 1.0,
+      "anywhere": true
+     }
+    ],
+    "sun": {
+     "x": 0.62,
+     "y": 0.78,
+     "color": "#ffd27a",
+     "r": 0.05
+    }
+   },
+   "props": [
+    {
+     "p": "river",
+     "x": 0,
+     "z": -3.6,
+     "len": 7.5
+    },
+    {
+     "p": "rootbridge",
+     "x": 0,
+     "z": -1.6,
+     "grow": 1,
+     "id": "rb",
+     "frame": 1.15,
+     "frameAt": [
+      0.25,
+      0.75,
+      -1.6
+     ]
+    },
+    {
+     "p": "steelbridge",
+     "x": 0.3,
+     "z": -5.2,
+     "rust": 1,
+     "broken": true,
+     "s": 0.8,
+     "id": "old"
+    },
+    {
+     "p": "waterfall",
+     "x": -4.6,
+     "z": -7.2,
+     "s": 0.9
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "delivery": "hook",
+   "spoken": "यार, मेघालय में लोग bridge बनाते नहीं... उगाते हैं.",
+   "place": "young",
+   "who": [
+    "dadi"
+   ],
+   "stand": {
+    "dadi": {
+     "x": -1.0,
+     "z": 0.3,
+     "face": 0.6
+    }
+   },
+   "mood": [
+    "smile",
+    "grin"
+   ],
+   "pose": [
+    "rest",
+    "point"
+   ],
+   "energy": 2,
+   "insert": [
+    "rb"
+   ],
+   "music": "comic",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.1
+    },
+    {
+     "name": "sparkle",
+     "at": 2.2
+    }
+   ],
+   "shots": {
+    "0": {
+     "cam": {
+      "preset": "wide",
+      "focus": [
+       -0.4,
+       0.9,
+       -0.7
+      ],
+      "move": "push"
+     }
+    }
+   },
+   "move": {
+    "dadi": {
+     "from": [
+      -1.4,
+      0.3
+     ],
+     "to": [
+      -1.0,
+      0.3
+     ],
+     "dur": 1.0,
+     "chunk": 0,
+     "endFace": 0.6
+    }
+   }
+  },
+  {
+   "id": "setup",
+   "delivery": "story",
+   "spoken": "पेड़ की जड़ें पकड़ो, नदी के ऊपर खींचो... और फिर wait करो. पंद्रह साल.",
+   "place": "young",
+   "who": [
+    "dadi"
+   ],
+   "mood": [
+    "calm",
+    "smile"
+   ],
+   "pose": [
+    "reach",
+    "hold"
+   ],
+   "energy": 2,
+   "style": "wide",
+   "target": 1.5,
+   "nums": {
+    "dadi": "15"
+   }
+  },
+  {
+   "id": "bamboo",
+   "delivery": "setup",
+   "spoken": "जड़ों को रास्ता दिखाने के लिए, बस बाँस का एक पतला सा ढाँचा.",
+   "place": "young",
+   "who": [
+    "dadi"
+   ],
+   "mood": "think",
+   "pose": "hold",
+   "energy": 1,
+   "insert": [
+    "rb"
+   ],
+   "nums": {
+    "dadi": null
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "id": "laugh",
+   "delivery": "rush",
+   "spoken": "ये देखकर, शहर से आया एक contractor ज़ोर से हँस पड़ा.",
+   "place": "young",
+   "who": [
+    "dadi",
+    "contractor"
+   ],
+   "stand": {
+    "dadi": {
+     "x": -1.0,
+     "z": 0.3,
+     "face": 0.6
+    },
+    "contractor": {
+     "x": 0.45,
+     "z": 0.55,
+     "face": -0.35
+    }
+   },
+   "mood": {
+    "contractor": "laugh",
+    "dadi": "calm"
+   },
+   "pose": {
+    "contractor": "hips",
+    "dadi": "rest"
+   },
+   "energy": 3,
+   "style": "comic",
+   "whip": true,
+   "sfx": [
+    {
+     "name": "clap",
+     "at": 1.8
+    }
+   ],
+   "move": {
+    "contractor": {
+     "from": [
+      1.9,
+      0.5
+     ],
+     "to": [
+      0.45,
+      0.55
+     ],
+     "dur": 1.1,
+     "chunk": 0,
+     "endFace": -0.35
+    }
+   }
+  },
+  {
+   "id": "jab1",
+   "delivery": "confess",
+   "voice": "M5",
+   "speed": 1.02,
+   "spoken": "पंद्रह साल? Boss, मैं steel का bridge पंद्रह दिन में बना दूँ!",
+   "place": "young",
+   "who": [
+    "contractor"
+   ],
+   "speaker": "contractor",
+   "mood": [
+    "smug",
+    "laugh"
+   ],
+   "pose": [
+    "shrug",
+    "point"
+   ],
+   "energy": 2,
+   "cam": [
+    "close",
+    "extreme"
+   ]
+  },
+  {
+   "id": "calm",
+   "delivery": "hold",
+   "spoken": "दादी ने कुछ नहीं कहा. बस, एक जड़ और बाँध दी.",
+   "place": "young",
+   "who": [
+    "dadi"
+   ],
+   "mood": [
+    "deadpan",
+    "calm"
+   ],
+   "pose": [
+    "rest",
+    "hold"
+   ],
+   "energy": 1,
+   "style": "calm",
+   "target": 1.7,
+   "music": "wonder"
+  },
+  {
+   "id": "built",
+   "delivery": "story",
+   "spoken": "और contractor ने सच में बना भी दिया. चमचमाता steel का bridge.",
+   "place": "steel",
+   "who": [
+    "contractor"
+   ],
+   "stand": {
+    "contractor": {
+     "x": 1.0,
+     "z": 0.3,
+     "face": -0.6
+    }
+   },
+   "mood": [
+    "grin",
+    "smug"
+   ],
+   "pose": [
+    "cheer",
+    "hips"
+   ],
+   "energy": 2,
+   "insert": [
+    "sb"
+   ],
+   "music": "comic",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.6
+    },
+    {
+     "name": "sparkle",
+     "at": 3.0
+    }
+   ],
+   "shots": {
+    "1": {
+     "cam": {
+      "preset": "insert",
+      "focus": "sb",
+      "az": -35,
+      "move": "orbit",
+      "sign": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "jab2",
+   "delivery": "build",
+   "voice": "M5",
+   "speed": 1.05,
+   "spoken": "दादी, आपका bridge... मेरे पोते की शादी तक तो बन जाएगा ना?",
+   "place": "steel",
+   "who": [
+    "contractor"
+   ],
+   "speaker": "contractor",
+   "mood": [
+    "laugh",
+    "smug"
+   ],
+   "pose": [
+    "point",
+    "hips"
+   ],
+   "energy": 3,
+   "style": "comic",
+   "sfx": [
+    {
+     "name": "clap",
+     "at": 2.8
+    }
+   ],
+   "stand": {
+    "contractor": {
+     "x": 1.0,
+     "z": 0.3,
+     "face": -0.6
+    }
+   }
+  },
+  {
+   "id": "years",
+   "delivery": "build",
+   "spoken": "पर दादी हर साल जड़ें बाँधती रही. एक साल, पाँच साल, दस साल.",
+   "place": "years",
+   "who": [
+    "dadi"
+   ],
+   "stand": {
+    "dadi": {
+     "x": -1.0,
+     "z": 0.3,
+     "face": 0.6
+    }
+   },
+   "mood": [
+    "calm",
+    "smile"
+   ],
+   "pose": [
+    "reach",
+    "hold",
+    "rest"
+   ],
+   "energy": 2,
+   "style": "wonder",
+   "target": 1.4,
+   "insert": [
+    "rb"
+   ],
+   "music": "wonder",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 2.2
+    },
+    {
+     "name": "tick",
+     "at": 3.0
+    },
+    {
+     "name": "tick",
+     "at": 3.8
+    }
+   ],
+   "move": {
+    "dadi": {
+     "from": [
+      -1.9,
+      0.3
+     ],
+     "to": [
+      -1.0,
+      0.3
+     ],
+     "dur": 2.2,
+     "chunk": 0,
+     "endFace": 0.6
+    }
+   }
+  },
+  {
+   "id": "dekho",
+   "delivery": "story",
+   "spoken": "देखो, बारिश में तुम्हारी cycle की chain पे जंग लग जाती है ना?",
+   "place": "steel",
+   "who": [
+    "contractor"
+   ],
+   "mood": "think",
+   "pose": "chin",
+   "energy": 1,
+   "style": "calm",
+   "insert": [
+    "sb"
+   ],
+   "stand": {
+    "contractor": {
+     "x": 1.0,
+     "z": 0.3,
+     "face": -0.6
+    }
+   }
+  },
+  {
+   "id": "clue",
+   "delivery": "reveal",
+   "clue": true,
+   "spoken": "अब सोचो. ये दुनिया की सबसे ज़्यादा बारिश वाली जगहों में से एक है.",
+   "place": "steel",
+   "who": [],
+   "energy": 1,
+   "style": "wide",
+   "target": 1.7,
+   "light": "cold",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "id": "storm",
+   "delivery": "reveal",
+   "spoken": "फिर आया monsoon. पानी, पानी... और बस पानी.",
+   "place": "flood",
+   "who": [
+    "dadi"
+   ],
+   "energy": 2,
+   "style": "wide",
+   "music": "storm",
+   "wind": true,
+   "sfx": [
+    {
+     "name": "rain",
+     "at": 0.0
+    },
+    {
+     "name": "rumble",
+     "at": 0.3
+    },
+    {
+     "name": "boom",
+     "at": 1.9,
+     "a": 0.14
+    }
+   ],
+   "stand": {
+    "dadi": {
+     "x": -1.0,
+     "z": 0.3,
+     "face": 0.6
+    }
+   },
+   "mood": [
+    "calm",
+    "deadpan"
+   ],
+   "pose": [
+    "reach",
+    "hold"
+   ]
+  },
+  {
+   "id": "fail",
+   "delivery": "hit",
+   "spoken": "Steel पे जंग. Bolt ढीले. और bridge बीच से झुक गया.",
+   "place": "flood",
+   "who": [
+    "contractor"
+   ],
+   "stand": {
+    "contractor": {
+     "x": 1.0,
+     "z": 0.3,
+     "face": -0.6
+    }
+   },
+   "mood": "panic",
+   "pose": [
+    "fear",
+    "head"
+   ],
+   "energy": 3,
+   "style": "tense",
+   "insert": [
+    "sb"
+   ],
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.5
+    },
+    {
+     "name": "creak",
+     "at": 1.6
+    },
+    {
+     "name": "thud",
+     "at": 2.6
+    }
+   ],
+   "shots": {
+    "1": {
+     "cam": {
+      "preset": "insert",
+      "focus": "sb",
+      "az": -35,
+      "move": "orbit",
+      "sign": 1
+     }
+    }
+   },
+   "move": {
+    "contractor": {
+     "from": [
+      1.0,
+      0.3
+     ],
+     "to": [
+      1.7,
+      0.9
+     ],
+     "dur": 0.8,
+     "chunk": 1,
+     "endFace": -0.6
+    }
+   }
+  },
+  {
+   "id": "payoff",
+   "delivery": "whisper",
+   "spoken": "<breath> उस दिन नदी पार करने के लिए... वो contractor भी, दादी के bridge पे ही चला.",
+   "place": "rootstorm",
+   "who": [
+    "contractor"
+   ],
+   "stand": {
+    "contractor": {
+     "x": 0.1,
+     "z": -1.45,
+     "face": "cam"
+    }
+   },
+   "acts": {
+    "contractor": {
+     "y": 0.62,
+     "sweat": 1
+    }
+   },
+   "mood": [
+    "sad",
+    "surprise"
+   ],
+   "pose": [
+    "fear",
+    "rest"
+   ],
+   "energy": 1,
+   "style": "intimate",
+   "music": "dark",
+   "sfx": [
+    {
+     "name": "step",
+     "at": 2.5
+    },
+    {
+     "name": "step",
+     "at": 3.0
+    }
+   ],
+   "cam": [
+    "wide",
+    "medium",
+    "close",
+    "low"
+   ],
+   "move": {
+    "contractor": {
+     "from": [
+      -0.9,
+      -1.45
+     ],
+     "to": [
+      0.1,
+      -1.45
+     ],
+     "dur": 1.4,
+     "chunk": 0,
+     "endFace": "cam"
+    }
+   }
+  },
+  {
+   "id": "alive",
+   "delivery": "hit",
+   "spoken": "क्योंकि ये bridge... ज़िंदा है.",
+   "place": "end",
+   "who": [
+    "dadi"
+   ],
+   "stand": {
+    "dadi": {
+     "x": -0.9,
+     "z": 0.35,
+     "face": 0.5
+    }
+   },
+   "mood": "smile",
+   "pose": "rest",
+   "energy": 1,
+   "style": "calm",
+   "insert": [
+    "rb"
+   ],
+   "music": "none",
+   "pause": 0.5,
+   "move": {
+    "dadi": {
+     "from": [
+      -1.7,
+      0.35
+     ],
+     "to": [
+      -0.9,
+      0.35
+     ],
+     "dur": 1.3,
+     "chunk": 0,
+     "endFace": 0.5
+    }
+   }
+  },
+  {
+   "id": "end",
+   "delivery": "final",
+   "spoken": "जितने ज़्यादा लोग इस पर चलते हैं... ये उतना ही strong होता जाता है.",
+   "place": "end",
+   "who": [
+    "dadi"
+   ],
+   "stand": {
+    "dadi": {
+     "x": -0.9,
+     "z": 0.35,
+     "face": 0.5
+    }
+   },
+   "mood": [
+    "calm",
+    "smile"
+   ],
+   "pose": [
+    "rest",
+    "point"
+   ],
+   "energy": 1,
+   "style": "reveal",
+   "reveal": true,
+   "insert": [
+    "rb"
+   ],
+   "music": "triumph",
+   "pause": 1.9,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.3
+    },
+    {
+     "name": "boom",
+     "at": 3.2,
+     "a": 0.12
+    },
+    {
+     "name": "chime",
+     "at": 4.6
+    }
+   ]
+  }
+ ]
+}

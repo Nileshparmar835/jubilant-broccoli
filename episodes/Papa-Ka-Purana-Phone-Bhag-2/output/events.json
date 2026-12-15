@@ -1,0 +1,234 @@
+[
+{
+"kind": "step",
+"t": 0.1
+},
+{
+"kind": "step",
+"t": 0.4
+},
+{
+"kind": "step",
+"t": 0.7
+},
+{
+"t": 0.893,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "step",
+"t": 1.0
+},
+{
+"t": 1.529,
+"kind": "cut",
+"energy": 3
+},
+{
+"t": 2.312,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "riser",
+"t": 2.6,
+"dur": 1.6
+},
+{
+"t": 3.351,
+"kind": "whoosh"
+},
+{
+"t": 4.434,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "braam",
+"t": 4.651,
+"a": 0.2
+},
+{
+"t": 5.242,
+"kind": "cut",
+"energy": 3
+},
+{
+"kind": "knock",
+"t": 7.188
+},
+{
+"kind": "knock",
+"t": 7.538
+},
+{
+"kind": "boom",
+"t": 11.286,
+"a": 0.1
+},
+{
+"t": 12.618,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 13.313,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 13.463,
+"kind": "hit"
+},
+{
+"t": 13.493,
+"kind": "flash"
+},
+{
+"kind": "buzz",
+"t": 22.454
+},
+{
+"kind": "buzz",
+"t": 23.154
+},
+{
+"t": 23.513,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "heartbeat",
+"t": 23.854
+},
+{
+"t": 24.245,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "sting",
+"t": 25.507
+},
+{
+"t": 31.736,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 32.774,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 35.559,
+"kind": "cut",
+"energy": 2
+},
+{
+"t": 36.345,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "door",
+"t": 36.76
+},
+{
+"kind": "creak",
+"t": 36.86
+},
+{
+"t": 37.243,
+"kind": "cut",
+"energy": 2
+},
+{
+"kind": "rain",
+"t": 38.515,
+"a": 0.05
+},
+{
+"kind": "sparkle",
+"t": 43.393
+},
+{
+"kind": "tick",
+"t": 45.949
+},
+{
+"kind": "tick",
+"t": 46.549
+},
+{
+"kind": "tick",
+"t": 47.149
+},
+{
+"kind": "tick",
+"t": 47.749
+},
+{
+"kind": "chime",
+"t": 48.849
+},
+{
+"kind": "click",
+"t": 53.295
+},
+{
+"kind": "click",
+"t": 53.495
+},
+{
+"kind": "click",
+"t": 53.695
+},
+{
+"kind": "click",
+"t": 53.895
+},
+{
+"kind": "click",
+"t": 55.296
+},
+{
+"kind": "click",
+"t": 55.596
+},
+{
+"kind": "click",
+"t": 55.896
+},
+{
+"kind": "click",
+"t": 56.196
+},
+{
+"t": 58.424,
+"kind": "flash"
+},
+{
+"kind": "whoosh",
+"t": 59.124
+},
+{
+"kind": "braam",
+"t": 59.174,
+"a": 0.24
+},
+{
+"t": 61.496,
+"kind": "hit"
+},
+{
+"t": 61.526,
+"kind": "flash"
+},
+{
+"kind": "chime",
+"t": 61.724,
+"a": 0.1
+}
+]

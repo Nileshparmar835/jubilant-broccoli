@@ -1,0 +1,119 @@
+[
+  {
+    "id": "hook",
+    "start": 0.0,
+    "speech_end": 4.41732,
+    "text": "पापा का पुराना फ़ोन, जो तीन साल से बंद पड़ा था... आज रात बज उठा.",
+    "delivery": "hook",
+    "speed": 1.1,
+    "pause": 0.16
+  },
+  {
+    "id": "msg",
+    "start": 4.57732,
+    "speech_end": 8.89472,
+    "text": "स्क्रीन पर बस एक लाइन थी. उसे दरवाज़ा मत खोलने देना.",
+    "delivery": "reveal",
+    "speed": 0.97,
+    "pause": 0.4
+  },
+  {
+    "id": "sender",
+    "start": 9.29472,
+    "speech_end": 12.06891,
+    "text": "भेजने वाला नंबर... पापा का ही था.",
+    "delivery": "reveal",
+    "speed": 0.97,
+    "pause": 0.6
+  },
+  {
+    "id": "joke",
+    "start": 12.66891,
+    "speech_end": 15.32485,
+    "text": "मुझे लगा, ये भैया का मज़ाक है. पक्का.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "asleep",
+    "start": 15.56485,
+    "speech_end": 19.41528,
+    "text": "पर भैया हॉस्टल में था. और पापा, बगल के कमरे में सो रहे थे.",
+    "delivery": "setup",
+    "speed": 1.0,
+    "pause": 0.36
+  },
+  {
+    "id": "msg2",
+    "start": 19.77528,
+    "speech_end": 22.37227,
+    "text": "फिर दूसरा मैसेज आया. रिया, घड़ी देखो.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "clue",
+    "start": 22.61227,
+    "speech_end": 27.27156,
+    "text": "ग्यारह बजकर ग्यारह. और सेकंड की सुई... उल्टी चल रही थी.",
+    "delivery": "reveal",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "knock",
+    "start": 27.77156,
+    "speech_end": 29.68168,
+    "text": "तभी नीचे, किसी ने दरवाज़ा खटखटाया.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "papa",
+    "start": 29.86168,
+    "speech_end": 32.81506,
+    "text": "<breath> और सीढ़ियों से, पापा की आवाज़ आई...",
+    "delivery": "whisper",
+    "speed": 0.95,
+    "pause": 0.45
+  },
+  {
+    "id": "papasay",
+    "start": 33.26506,
+    "speech_end": 34.65379,
+    "text": "रुको... मैं खोलता हूँ.",
+    "delivery": "confess",
+    "speed": 0.92,
+    "pause": 0.35
+  },
+  {
+    "id": "run",
+    "start": 35.00379,
+    "speech_end": 36.71499,
+    "text": "मैं चीखी. पापा, नहीं!",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "last",
+    "start": 37.26499,
+    "speech_end": 39.4207,
+    "text": "तभी फ़ोन पर, उस मैसेज का टाइम दिखा.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "end",
+    "start": 39.6607,
+    "speech_end": 43.40302,
+    "text": "भेजा गया था... कल रात, ग्यारह बजकर ग्यारह पर.",
+    "delivery": "final",
+    "speed": 0.95,
+    "pause": 2.2
+  }
+]

@@ -1,0 +1,568 @@
+{
+ "title": "पुलिस ने कबूतर क्यों पाले?",
+ "narrator": {
+  "engine": "supertonic",
+  "lang": "hi",
+  "voice": "M1",
+  "steps": 12,
+  "speed": 1.04,
+  "name": "कथावाचक"
+ },
+ "music": {
+  "key": 57,
+  "start": "comic",
+  "gain": 1.2,
+  "fxGain": 1.2,
+  "duck": 0.45
+ },
+ "accent": [
+  "कबूतर",
+  "तूफ़ान",
+  "टेलीफ़ोन",
+  "रेडियो",
+  "मदद"
+ ],
+ "cast": {
+  "trainer": {
+   "name": "ट्रेनर",
+   "role": "कबूतरों का ट्रेनर",
+   "coat": "#5f7f5a",
+   "accent": "#e8c27a",
+   "hair": "#d9d4cc",
+   "hairStyle": "cap",
+   "pattern": "buttons",
+   "elder": true,
+   "size": 0.98
+  },
+  "officer": {
+   "name": "अफ़सर",
+   "role": "मज़ाक उड़ाने वाला अफ़सर",
+   "coat": "#b8955a",
+   "accent": "#3a2a1a",
+   "hair": "#1d1a18",
+   "hairStyle": "neat",
+   "pattern": "suit",
+   "glasses": true,
+   "size": 1.1
+  }
+ },
+ "places": {
+  "yard": {
+   "kind": "yard",
+   "time": "dusk",
+   "extra": [
+    {
+     "p": "coop",
+     "x": 0.9,
+     "z": -1.0,
+     "id": "coop"
+    },
+    {
+     "p": "pigeon",
+     "x": 0.75,
+     "y": 1.3,
+     "z": -0.95,
+     "id": "pg",
+     "ry": -0.9
+    },
+    {
+     "p": "pigeon",
+     "x": 1.1,
+     "y": 1.3,
+     "z": -1.0,
+     "ry": -0.9
+    },
+    {
+     "p": "pigeon",
+     "x": 0.4,
+     "y": 0.0,
+     "z": 0.3,
+     "ry": -0.9,
+     "capsule": true,
+     "id": "pgleg"
+    },
+    {
+     "p": "tree",
+     "x": -2.0,
+     "z": -1.3
+    },
+    {
+     "p": "fence",
+     "x": 0,
+     "z": -1.6
+    }
+   ]
+  },
+  "office": {
+   "kind": "office",
+   "time": "warm",
+   "door": true,
+   "doorSign": "पुलिस थाना",
+   "extra": [
+    {
+     "p": "phone",
+     "x": 0.3,
+     "y": 0.8,
+     "z": -1.3,
+     "id": "tel"
+    },
+    {
+     "p": "radio",
+     "x": -0.4,
+     "y": 0.8,
+     "z": -1.3,
+     "id": "radio"
+    }
+   ]
+  },
+  "sky": {
+   "kind": "roof",
+   "time": "dusk",
+   "extra": [
+    {
+     "p": "pigeon",
+     "x": 0,
+     "y": 1.15,
+     "z": 0.3,
+     "fly": true,
+     "capsule": true,
+     "id": "fly",
+     "ry": -0.9
+    },
+    {
+     "p": "pigeon",
+     "x": -0.8,
+     "y": 1.9,
+     "z": -1.0,
+     "fly": true,
+     "ry": -0.9
+    },
+    {
+     "p": "pigeon",
+     "x": 0.9,
+     "y": 2.1,
+     "z": -1.3,
+     "fly": true,
+     "ry": -0.9
+    }
+   ]
+  },
+  "storm": {
+   "kind": "street",
+   "time": "storm",
+   "rain": true,
+   "extra": [
+    {
+     "p": "streetlamp",
+     "x": -1.2,
+     "z": -1.0,
+     "power": 2
+    },
+    {
+     "p": "house",
+     "x": 1.4,
+     "z": -1.6
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "delivery": "hook",
+   "spoken": "पुलिस ने बंदूकों के साथ... दो सौ कबूतर भी भर्ती कर लिए.",
+   "place": "yard",
+   "who": [
+    "trainer"
+   ],
+   "stand": {
+    "trainer": {
+     "x": -0.3,
+     "z": 0.3,
+     "face": 0.4
+    }
+   },
+   "mood": [
+    "smile",
+    "grin"
+   ],
+   "pose": [
+    "rest",
+    "point"
+   ],
+   "energy": 2,
+   "insert": [
+    "pg"
+   ],
+   "music": "comic",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.2
+    },
+    {
+     "name": "sparkle",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": "army",
+   "delivery": "story",
+   "spoken": "ये कबूतर, अमेरिकी सेना से मिले थे. और देखते ही देखते, थानों में सात सौ कबूतर हो गए.",
+   "place": "yard",
+   "who": [
+    "trainer"
+   ],
+   "mood": "smile",
+   "pose": [
+    "hold",
+    "cheer"
+   ],
+   "energy": 2,
+   "style": "wide",
+   "target": 1.6,
+   "nums": {
+    "trainer": "700"
+   }
+  },
+  {
+   "id": "capsule",
+   "delivery": "setup",
+   "spoken": "हर कबूतर के पैर में, एक छोटी सी कैप्सूल. अंदर, प्याज़ के छिलके जैसा पतला काग़ज़.",
+   "place": "yard",
+   "who": [
+    "trainer"
+   ],
+   "mood": "think",
+   "pose": "hold",
+   "energy": 1,
+   "insert": [
+    "pgleg"
+   ],
+   "nums": {
+    "trainer": null
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "id": "laugh",
+   "delivery": "rush",
+   "spoken": "तभी एक अफ़सर, ठहाका मारकर हँसा.",
+   "place": "office",
+   "who": [
+    "officer"
+   ],
+   "stand": {
+    "officer": {
+     "x": 0,
+     "z": 0.2,
+     "face": "cam"
+    }
+   },
+   "mood": "laugh",
+   "pose": "hips",
+   "energy": 3,
+   "style": "comic",
+   "whip": true
+  },
+  {
+   "id": "quote",
+   "delivery": "confess",
+   "voice": "M5",
+   "speed": 1.0,
+   "spoken": "कबूतर? अब चिट्ठी भी चोंच से लिखवाओगे क्या?",
+   "place": "office",
+   "who": [
+    "officer"
+   ],
+   "speaker": "officer",
+   "mood": [
+    "smug",
+    "laugh"
+   ],
+   "pose": [
+    "shrug",
+    "hips"
+   ],
+   "energy": 2,
+   "cam": [
+    "close",
+    "extreme"
+   ],
+   "sfx": [
+    {
+     "name": "clap",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "id": "calm",
+   "delivery": "hold",
+   "spoken": "ट्रेनर ने कुछ नहीं कहा. बस, दाना डाला.",
+   "place": "yard",
+   "who": [
+    "trainer"
+   ],
+   "mood": [
+    "deadpan",
+    "calm"
+   ],
+   "pose": [
+    "rest",
+    "hold"
+   ],
+   "energy": 1,
+   "style": "calm",
+   "target": 1.7,
+   "music": "wonder"
+  },
+  {
+   "id": "tel",
+   "delivery": "story",
+   "spoken": "फिर थानों में टेलीफ़ोन आ गया. अफ़सर बोला, अब तो इन्हें उड़ा दो.",
+   "place": "office",
+   "who": [
+    "officer"
+   ],
+   "mood": [
+    "smug",
+    "grin"
+   ],
+   "pose": [
+    "phone",
+    "point"
+   ],
+   "energy": 2,
+   "insert": [
+    "tel"
+   ],
+   "music": "comic",
+   "sfx": [
+    {
+     "name": "ring",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "delivery": "rush",
+   "spoken": "फिर वायरलेस रेडियो आया. अब तो रोज़ ताने. कबूतर बाबा, आज कौनसी डाक आई?",
+   "place": "office",
+   "who": [
+    "officer"
+   ],
+   "mood": [
+    "laugh",
+    "smug"
+   ],
+   "pose": [
+    "point",
+    "hips"
+   ],
+   "energy": 3,
+   "style": "comic",
+   "insert": [
+    "radio"
+   ],
+   "sfx": [
+    {
+     "name": "buzz",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "id": "daily",
+   "delivery": "build",
+   "spoken": "पर ट्रेनर रोज़ सुबह कबूतर उड़ाता रहा. एक घंटे में, पचपन किलोमीटर.",
+   "place": "sky",
+   "who": [],
+   "energy": 2,
+   "style": "wonder",
+   "target": 1.6,
+   "insert": [
+    "fly"
+   ],
+   "music": "wonder",
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.5
+    },
+    {
+     "name": "whoosh",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": "yousee",
+   "delivery": "story",
+   "spoken": "देखो, तुम आँख बंद करके भी, अपने घर का रास्ता पहचान लेते हो ना? ये कबूतर भी. धरती का चुंबक, इनका नक्शा है.",
+   "place": "yard",
+   "who": [
+    "trainer"
+   ],
+   "mood": [
+    "smile",
+    "think"
+   ],
+   "pose": [
+    "point",
+    "eyes",
+    "rest"
+   ],
+   "energy": 1,
+   "style": "calm",
+   "target": 1.7
+  },
+  {
+   "id": "storm",
+   "delivery": "reveal",
+   "spoken": "फिर एक रात, समुद्र से भयानक तूफ़ान आया.",
+   "place": "storm",
+   "who": [],
+   "energy": 2,
+   "style": "wide",
+   "music": "storm",
+   "wind": true,
+   "sfx": [
+    {
+     "name": "rumble",
+     "at": 0.2
+    },
+    {
+     "name": "rain",
+     "at": 0.0
+    },
+    {
+     "name": "boom",
+     "at": 1.8,
+     "a": 0.14
+    }
+   ]
+  },
+  {
+   "id": "down",
+   "delivery": "hit",
+   "spoken": "खंभे गिर गए. फ़ोन बंद. रेडियो ख़ामोश.",
+   "place": "office",
+   "who": [
+    "officer"
+   ],
+   "mood": "panic",
+   "pose": [
+    "fear",
+    "press"
+   ],
+   "energy": 3,
+   "style": "tense",
+   "light": "dark",
+   "insert": [
+    "tel",
+    "radio"
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.4
+    },
+    {
+     "name": "click",
+     "at": 1.3
+    },
+    {
+     "name": "click",
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "delivery": "whisper",
+   "spoken": "<breath> उसी अफ़सर ने, काँपते हाथों से लिखा. मदद भेजो.",
+   "place": "office",
+   "who": [
+    "officer"
+   ],
+   "mood": [
+    "sad",
+    "panic"
+   ],
+   "pose": [
+    "hold",
+    "hold"
+   ],
+   "energy": 1,
+   "style": "intimate",
+   "light": "dark",
+   "acts": {
+    "officer": {
+     "sweat": 1
+    }
+   },
+   "music": "dark"
+  },
+  {
+   "id": "tie",
+   "delivery": "story",
+   "spoken": "और वो काग़ज़, एक कबूतर के पैर में बाँध दिया.",
+   "place": "yard",
+   "who": [
+    "trainer"
+   ],
+   "mood": "calm",
+   "pose": "hold",
+   "energy": 1,
+   "light": "storm",
+   "insert": [
+    "pgleg"
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "delivery": "final",
+   "spoken": "उस रात, बाहर की दुनिया से जुड़ने का... बस एक ही रास्ता बचा था. यही कबूतर.",
+   "place": "sky",
+   "who": [],
+   "energy": 1,
+   "style": "reveal",
+   "reveal": true,
+   "light": "storm",
+   "insert": [
+    "fly"
+   ],
+   "music": "triumph",
+   "pause": 1.8,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.4
+    },
+    {
+     "name": "boom",
+     "at": 3.6,
+     "a": 0.18
+    },
+    {
+     "name": "chime",
+     "at": 5.2
+    }
+   ]
+  }
+ ]
+}

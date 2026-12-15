@@ -1,0 +1,155 @@
+[
+  {
+    "id": "run",
+    "start": 0.0,
+    "speech_end": 3.17132,
+    "text": "मैं सीढ़ियों से नीचे भागी. पापा का हाथ, कुंडी पर था.",
+    "delivery": "rush",
+    "speed": 1.15,
+    "pause": 0.18
+  },
+  {
+    "id": "stop",
+    "start": 3.35132,
+    "speech_end": 6.43841,
+    "text": "मैंने उनका हाथ पकड़ लिया. पापा, मत खोलो!",
+    "delivery": "hit",
+    "speed": 0.95,
+    "pause": 0.55
+  },
+  {
+    "id": "voice",
+    "start": 6.98841,
+    "speech_end": 9.25637,
+    "text": "तभी बाहर से, एक आवाज़ आई...",
+    "delivery": "reveal",
+    "speed": 0.97,
+    "pause": 0.4
+  },
+  {
+    "id": "bhaiya",
+    "start": 9.65637,
+    "speech_end": 10.58615,
+    "text": "भैया... मैं हूँ.",
+    "delivery": "confess",
+    "speed": 0.93,
+    "pause": 0.6
+  },
+  {
+    "id": "freeze",
+    "start": 11.18615,
+    "speech_end": 14.54934,
+    "text": "<breath> पापा जैसे पत्थर बन गए. वो चाचा थे.",
+    "delivery": "twist",
+    "speed": 0.97,
+    "pause": 0.45
+  },
+  {
+    "id": "past",
+    "start": 14.99934,
+    "speech_end": 19.90816,
+    "text": "<sigh> तीन साल पहले, एक झगड़े के बाद... पापा ने वही फ़ोन बंद कर दिया था.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "past2",
+    "start": 20.14816,
+    "speech_end": 22.01397,
+    "text": "चाचा का नंबर, बस उसी में था.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "msg3",
+    "start": 22.25397,
+    "speech_end": 25.1673,
+    "text": "मेरे हाथ में फ़ोन, फिर काँपा. तीसरा मैसेज.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "full",
+    "start": 25.4073,
+    "speech_end": 30.40757,
+    "text": "इस बार पूरा मैसेज खुला. उसे दरवाज़ा मत खोलने देना... अकेले.",
+    "delivery": "reveal",
+    "speed": 0.97,
+    "pause": 0.5
+  },
+  {
+    "id": "aadhi",
+    "start": 30.90757,
+    "speech_end": 34.12029,
+    "text": "मैं समझ गई. स्क्रीन पर बस, आधी लाइन दिखी थी.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "together",
+    "start": 34.36029,
+    "speech_end": 38.2746,
+    "text": "मैंने पापा का हाथ छोड़ा नहीं. हमने दरवाज़ा, साथ में खोला.",
+    "delivery": "build",
+    "speed": 1.04,
+    "pause": 0.24
+  },
+  {
+    "id": "chacha",
+    "start": 38.5146,
+    "speech_end": 41.95306,
+    "text": "चाचा के हाथ में, मिठाई का डिब्बा था. और आँखों में, आँसू.",
+    "delivery": "story",
+    "speed": 1.05,
+    "pause": 0.24
+  },
+  {
+    "id": "hug",
+    "start": 42.19306,
+    "speech_end": 44.94866,
+    "text": "<breath> पापा कुछ नहीं बोले. बस, गले लगा लिया.",
+    "delivery": "confess",
+    "speed": 0.95,
+    "pause": 0.5
+  },
+  {
+    "id": "clock",
+    "start": 45.44866,
+    "speech_end": 50.29492,
+    "text": "ऊपर, घड़ी की सुई, फिर से सीधी चलने लगी. ग्यारह बजकर बारह.",
+    "delivery": "reveal",
+    "speed": 0.97,
+    "pause": 0.4
+  },
+  {
+    "id": "type",
+    "start": 50.69492,
+    "speech_end": 54.63626,
+    "text": "उस रात, मैंने पापा का पुराना फ़ोन उठाया. और टाइप किया.",
+    "delivery": "setup",
+    "speed": 1.0,
+    "pause": 0.36
+  },
+  {
+    "id": "loop",
+    "start": 54.99626,
+    "speech_end": 57.97381,
+    "text": "उसे दरवाज़ा मत खोलने देना... अकेले.",
+    "delivery": "whisper",
+    "speed": 0.95,
+    "pause": 0.45
+  },
+  {
+    "id": "end",
+    "start": 58.42381,
+    "speech_end": 62.33937,
+    "text": "और भेज दिया... कल रात, ग्यारह बजकर ग्यारह पर.",
+    "delivery": "final",
+    "speed": 0.95,
+    "pause": 2.2
+  }
+]
